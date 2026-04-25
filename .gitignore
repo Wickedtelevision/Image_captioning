@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+
+# IDEs
+.vscode/
+.idea/
+
+# Large data and models
+*.pt
+*.pth
+*.pkl
+Uit-Vilc/dataset/
+checkpoints/
+checkpoints_vi/
+ext_data/
+
+# Logs and outputs
+*.log
+train_log.txt
+train_20epochs_log.txt
+batch_test_results.txt
+
+# OS generated files
+.DS_Store
+Thumbs.db
